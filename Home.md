@@ -2,7 +2,7 @@
 We have website and machine <br> 
 
 <strong><ul>
-
+<li><a href = "https://github.com/SSIvanov19/Medicine/wiki/About-Us">  About us </a> </li>
 </ul>
 </strong>
 
